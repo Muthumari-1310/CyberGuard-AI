@@ -67,7 +67,7 @@ else {
       }
 
       // AI Explanation API
-      const aiResponse = await fetch("http://localhost:5000/ai-explain", {
+      const aiResponse = await fetch("https://cyberguard-ai-backend-dfzx.onrender.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

@@ -3,7 +3,7 @@ const mongoose =require("mongoose");
 const cors = require("cors");
 require("dotenv").config();
 const { GoogleGenAI } = require("@google/genai");
-const scamIndicators = require("./scamIndicators");
+const scamIndicators = require("./scamindicators");
 const ai = new GoogleGenAI({
   apiKey:process.env.GOOGLE_API_KEY
 });

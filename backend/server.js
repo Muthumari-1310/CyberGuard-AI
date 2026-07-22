@@ -5,7 +5,7 @@ require("dotenv").config();
 const { GoogleGenAI } = require("@google/genai");
 const scamIndicators = require("./scamIndicators");
 const ai = new GoogleGenAI({
-  apiKey:"AQ.Ab8RN6KQcknXaVN-TLq00SoFMDWas1JqZBmhdQmBrnkJ8ZWdmQ"
+  apiKey:process.env.GOOGLE_API_KEY
 });
 
 const app = express();

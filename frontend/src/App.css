@@ -1,0 +1,470 @@
+/* Background */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    min-height:100vh;
+}
+
+/* Main Dashboard */
+
+.dashboard{
+    max-width:1000px;
+    margin:30px auto;
+    padding:30px;
+}
+
+/* Header */
+
+.header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.header h1{
+    font-size:40px;
+    margin:0;
+    text-shadow:0 0 15px #38bdf8;
+}
+
+/* Main Heading */
+
+.dashboard h2{
+    color:#7dd3fc;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:30px;
+    letter-spacing:1px;
+    text-shadow:0 0 10px #38bdf8;
+}
+
+/* Scanner */
+
+.scanner-box{
+    background:#111827;
+    border:1px solid #38bdf8;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:25px;
+    box-shadow:0 0 20px rgba(56,189,248,0.3);
+}
+
+textarea{
+    width:95%;
+    height:170px;
+    padding:15px;
+    border-radius:12px;
+    border:none;
+    resize:none;
+    background:#1e293b;
+    color:white;
+    font-size:16px;
+    outline:none;
+}
+
+textarea::placeholder{
+    color:#94a3b8;
+}
+
+textarea:focus{
+    box-shadow:0 0 10px #38bdf8;
+}
+
+/* Button */
+
+button{
+    margin-top:15px;
+    padding:12px 28px;
+    border:none;
+    border-radius:10px;
+    background:#0ea5e9;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+}
+
+button:hover{
+    background:#0284c7;
+    transform:scale(1.05);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+/* Result Box */
+
+.result-box{
+    background:#111827;
+    border-left:6px solid #ef4444;
+    border-radius:15px;
+    padding:20px;
+    margin-top:25px;
+    box-shadow:0 0 15px rgba(239,68,68,.3);
+}
+
+.result-box h3{
+    color:#38bdf8;
+}
+
+.result-box p{
+    line-height:1.7;
+}
+
+/* History */
+
+.history-box{
+    background:#111827;
+    border-radius:15px;
+    padding:20px;
+    margin-top:30px;
+    box-shadow:0 0 15px rgba(56,189,248,.3);
+}
+
+.history-box h2{
+    color:#38bdf8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+}
+
+.history-box button{
+    margin-bottom:20px;
+}
+
+.history-box div{
+    background:#1e293b;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:15px;
+    text-align:left;
+    border-left:5px solid #0ea5e9;
+    transition:.3s;
+}
+
+.history-box div:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 15px #38bdf8;
+}
+
+/* Tips */
+
+.tips-box{
+    background:#111827;
+    border-radius:15px;
+    padding:20px;
+    margin-top:30px;
+    box-shadow:0 0 15px rgba(34,197,94,.3);
+}
+
+.tips-box h3{
+    color:#22c55e;
+}
+
+.tips-box ul{
+    text-align:left;
+    line-height:2;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.dashboard{
+    padding:15px;
+}
+
+textarea{
+    width:90%;
+}
+
+.header h1{
+    font-size:30px;
+}
+
+.dashboard h2{
+    font-size:20px;
+}
+
+}
+.risk-meter {
+  width: 100%;
+  height: 18px;
+  background: #dcdcdc;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.risk-fill {
+  height: 100%;
+  background: linear-gradient(to right, green, yellow, red);
+  transition: width 0.8s ease;
+}
+/* ---------- Threat History ---------- */
+
+.history-box{
+
+margin-top:40px;
+
+background:white;
+
+padding:25px;
+
+border-radius:18px;
+
+box-shadow:0 0 15px rgba(0,0,0,.2);
+
+max-height:500px;
+
+overflow-y:auto;
+
+}
+
+.history-card{
+
+padding:18px;
+
+border-radius:15px;
+
+margin-top:18px;
+
+transition:.3s;
+
+}
+
+.history-card:hover{
+
+transform:scale(1.02);
+
+}
+
+.history-card.danger{
+
+background:#ffe6e6;
+
+border-left:8px solid red;
+
+}
+
+.history-card.safe{
+
+background:#e8fff0;
+
+border-left:8px solid green;
+
+}
+
+.history-message{
+
+background:#f4f4f4;
+
+padding:10px;
+
+border-radius:8px;
+
+}
+
+.history-ai{
+
+font-style:italic;
+
+color:#003366;
+
+}
+
+.history-time{
+
+margin-top:10px;
+
+color:gray;
+
+font-size:13px;
+
+}
+.logo{
+    width:90px;
+    height:90px;
+    border-radius:15px;
+    margin-right:15px;
+}
+
+.tagline{
+    color:white;
+    font-size:18px;
+    margin-top:5px;
+    letter-spacing:2px;
+}
+.dashboard{
+
+max-width:1100px;
+
+margin:40px auto;
+
+padding:30px;
+
+}
+
+.scanner-box,
+.result-box,
+.history-box,
+.tips-box{
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(12px);
+
+border-radius:20px;
+
+padding:25px;
+
+margin-top:25px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+color:white;
+
+}
+
+button{
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+padding:14px 28px;
+
+border-radius:12px;
+
+font-size:17px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+background:#1d4ed8;
+
+transform:translateY(-2px);
+
+box-shadow:0 0 20px rgba(37,99,235,.6);
+
+}
+
+textarea{
+
+width:100%;
+
+height:170px;
+
+border:none;
+
+border-radius:15px;
+
+padding:15px;
+
+font-size:16px;
+
+resize:none;
+
+outline:none;
+
+margin-bottom:20px;
+
+}
+
+h1,h2,h3{
+
+color:white;
+
+}
+
+p{
+
+line-height:1.6;
+
+}
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.result-box,
+.history-box,
+.tips-box,
+.scanner-box{
+
+animation:fadeIn .7s ease;
+
+}
+.scan-btn{
+    width:220px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+/* Threat History Text Fix */
+
+.history-card{
+    color:#222;
+}
+
+.history-card h3{
+    color:#111;
+}
+
+.history-card p{
+    color:#222;
+}
+
+.history-card strong{
+    color:#000;
+}
+
+.history-time{
+    color:#555;
+}
+
+.history-message{
+    color:#222;
+}
+
+.history-ai{
+    color:#003366;
+}
+.history-box > p{
+    color:white;
+}
+.result-box h3{
+    margin:8px 0;
+}

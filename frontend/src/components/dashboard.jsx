@@ -41,7 +41,7 @@ else {
     setInputType("💬 Message");
 }
       // Scam Detection API
-      const response = await fetch("http://localhost:5000/check-scam", {
+      const response = await fetch("https://cyberguard-ai-backend-dfzx.onrender.com/check-scam", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -67,7 +67,7 @@ else {
       }
 
       // AI Explanation API
-      const aiResponse = await fetch("https://cyberguard-ai-backend-dfzx.onrender.com", {
+      const aiResponse = await fetch("https://cyberguard-ai-backend-dfzx.onrender.com/ai-explain", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
